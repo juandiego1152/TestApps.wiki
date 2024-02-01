@@ -17,6 +17,8 @@ It's not a functional app for us since it is necessary to write a comment in the
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/5321a91c-33cb-4b2b-9b5e-2d37bb2b58d8)
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/854ea71e-10f0-41df-8c6c-8d6530adcfd0)
 
+Here we can read more about the pull request dependencies: https://www.dpulls.com/docs#/dependencies
+
 
 
 
