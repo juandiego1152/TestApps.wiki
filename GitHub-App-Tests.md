@@ -14,8 +14,9 @@ Update option, update the branch with the origin branch and create a new Pull Re
 ## dpulls https://www.dpulls.com/docs#/quickstart
 It's not a functional app for us since it is necessary to write a comment in the pull request with the number of PR that it depends on. 
 
-![image](https://github.com/juandiego1152/TestApps/assets/28796562/b28d0c60-e7be-43ad-bcef-ca37ce06991e)
-![image](https://github.com/juandiego1152/TestApps/assets/28796562/4fa7ef35-b861-419a-89b5-3d9d207f0b0b)
+![image](https://github.com/juandiego1152/TestApps/assets/28796562/5321a91c-33cb-4b2b-9b5e-2d37bb2b58d8)
+![image](https://github.com/juandiego1152/TestApps/assets/28796562/854ea71e-10f0-41df-8c6c-8d6530adcfd0)
+
 
 
 
