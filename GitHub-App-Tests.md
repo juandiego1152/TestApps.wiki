@@ -1,3 +1,23 @@
+
+Resolve conflict within GitHub page. 
+GitHub lets us resolve the conflicts on the same page. 
+
+![image](https://github.com/juandiego1152/TestApps/assets/28796562/12f0a6a4-3212-441e-8b81-dd0c4fdbfc47)
+
+The problem in our case is we have some protected branches and the merge option is disable. 
+
+![image](https://github.com/juandiego1152/TestApps/assets/28796562/a40c75f4-6b6f-4472-a8bf-3423b0bfe123)
+
+
+
+
+
+
+
+
+
+
+
 Mergify
 let us see "All pull requests" and also "My pull request" 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/b587513b-12ad-4268-8df3-473360de676f)
