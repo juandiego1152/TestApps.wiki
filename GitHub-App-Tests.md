@@ -14,6 +14,12 @@ For this test we have created a repo and did some Pull Request to have conflicts
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/b5a815fb-00d2-4e65-9853-a82de9e723bc)
 
+What about the: Branch protection rules ? Some configs apply to the specific branch that we put there. One rule is about Allowing force pushes, this allows specific people to force a push. 
+
+![image](https://github.com/juandiego1152/TestApps/assets/28796562/35722d50-769e-4771-b168-f7bd81acd547)
+
+
+
 
 
 
