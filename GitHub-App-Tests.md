@@ -11,7 +11,7 @@ Update option, update the branch with the origin branch and create a new Pull Re
 
 
 ## meercode
-The page isn't working: https://api.meercode.io/api/github/callback?code=0641a68a825ec3978926&state=login
+The page isn't working after install the app from marketplace: https://api.meercode.io/api/github/callback?code=0641a68a825ec3978926&state=login
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/aba988ff-f838-4c81-98fc-98bf34fc64f3)
 
 ## dpulls https://www.dpulls.com/docs#/quickstart
