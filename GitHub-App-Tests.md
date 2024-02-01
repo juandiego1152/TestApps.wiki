@@ -10,6 +10,8 @@ The problem in our case is we have some protected branches and the merge option 
 
 For this test we have created a repo and did some Pull Request to have conflicts there. 
 
+![image](https://github.com/juandiego1152/TestApps/assets/28796562/96f03c4e-dfa4-403c-8b82-e756b156f12c)
+
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/b5a815fb-00d2-4e65-9853-a82de9e723bc)
 
 
