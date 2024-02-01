@@ -21,6 +21,7 @@ What about the: Branch protection rules ? Some configs apply to the specific bra
 Also, we have a ruleset, which lets us apply some config rules to a set of branches, maybe with a pattern (release/, main...), with a specific name or even all the branches. The problem with the ruleset in our case covering conflicts is if we "Block force pushes" (picture 2 below) also we're going to block allowed people to force the push that we put in the Branch Protection Rules section. 
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/089801d1-e2a2-41b2-9e6d-db84e64532df)
+
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/01ac68e9-2a5c-4d4a-b18c-3e4f021823fe)
 
 
@@ -34,7 +35,7 @@ Also, we have a ruleset, which lets us apply some config rules to a set of branc
 
 
 
-Mergify
+## Mergify
 let us see "All pull requests" and also "My pull request" 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/b587513b-12ad-4268-8df3-473360de676f)
 
