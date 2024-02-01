@@ -7,5 +7,7 @@ And it give us some tools go merge the Pr.
 
 Update option, update the branch with the origin branch and create a new Pull Request
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/55d48f7f-98ef-4206-8f62-26acbe9ba4ec)
+![image](https://github.com/juandiego1152/TestApps/assets/28796562/dc327f0f-3c6c-4e67-8a87-bb147f2e397e)
+
 
 
