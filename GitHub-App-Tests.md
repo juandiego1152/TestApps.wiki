@@ -5,7 +5,7 @@ let us see "All pull requests" and also "My pull request"
 And it give us some tools go merge the Pr. 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/6c7c5124-50c9-4cc1-b627-d065e9fd44e6)
 
-Update option
+Update option, update the branch with the origin branch and create a new Pull Request
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/55d48f7f-98ef-4206-8f62-26acbe9ba4ec)
 
 
