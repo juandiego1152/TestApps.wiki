@@ -8,6 +8,12 @@ The problem in our case is we have some protected branches and the merge option 
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/a40c75f4-6b6f-4472-a8bf-3423b0bfe123)
 
+For this test we have created a repo and did some Pull Request to have conflicts there. 
+
+![image](https://github.com/juandiego1152/TestApps/assets/28796562/b5a815fb-00d2-4e65-9853-a82de9e723bc)
+
+
+
 
 
 
