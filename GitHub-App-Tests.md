@@ -36,7 +36,7 @@ Pull request review from profile allowed.
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/8575b0c0-ae79-4a02-94bd-3233ccce0ed6)
 
-Pull request review form profile NOT allowed.
+Pull request review from profile NOT allowed.
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/4110caea-227e-4fd7-ae53-bd6ab1e6346b)
 
