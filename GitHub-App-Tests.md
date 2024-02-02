@@ -26,6 +26,22 @@ Also, we have a ruleset, which lets us apply some config rules to a set of branc
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/01ac68e9-2a5c-4d4a-b18c-3e4f021823fe)
 
+In the next example, we're going to allow one account to force pushes, but we're not going to block force pushes form the rulesets. We can see that the account allowed could resolve conflict while another no. 
+
+Account allowed: 
+![image](https://github.com/juandiego1152/TestApps/assets/28796562/b9262231-de4e-479b-9896-c1c7f59cb72e)
+
+Pull request review from profile allowed.
+![image](https://github.com/juandiego1152/TestApps/assets/28796562/8575b0c0-ae79-4a02-94bd-3233ccce0ed6)
+
+Pull request review form profile NOT allowed.
+![image](https://github.com/juandiego1152/TestApps/assets/28796562/4110caea-227e-4fd7-ae53-bd6ab1e6346b)
+
+
+
+
+
+
 
 
 
