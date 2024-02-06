@@ -33,20 +33,21 @@ Pull request review from profile NOT in the team.
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/4110caea-227e-4fd7-ae53-bd6ab1e6346b)
 
 
+Also, we tried to do a force push Not having and having permission to do the update. 
+
+![image](https://github.com/juandiego1152/TestApps/assets/28796562/507c406a-6a75-4568-a421-f3906351b96e)
 
 
 
 ## Mergify
-Allow us to see "All pull requests" and also "My pull request" 
+Allow us to see all the pull requests" and it gives us some tools to merge the Pr. 
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/b587513b-12ad-4268-8df3-473360de676f)
 
-And it give us some tools go merge the Pr. 
-
-![image](https://github.com/juandiego1152/TestApps/assets/28796562/6c7c5124-50c9-4cc1-b627-d065e9fd44e6)
-
 Update option, update the branch with the origin branch and create a new Pull Request
+
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/55d48f7f-98ef-4206-8f62-26acbe9ba4ec)
+
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/dc327f0f-3c6c-4e67-8a87-bb147f2e397e)
 
 
