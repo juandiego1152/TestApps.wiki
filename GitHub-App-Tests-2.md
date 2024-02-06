@@ -22,12 +22,13 @@ In the next example, we're going to add one team to Bypass list in this specifi 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/d3add0ba-95a0-4c27-b4ce-9bf3a63df7fe)
 
 
-
 Pull request review from profile in the team.
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/8575b0c0-ae79-4a02-94bd-3233ccce0ed6)
 
 Pull request review from profile NOT in the team.
+
+![image](https://github.com/juandiego1152/TestApps/assets/28796562/86d04b02-fd00-4ba9-8c26-025507d8d4f2)
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/4110caea-227e-4fd7-ae53-bd6ab1e6346b)
 
@@ -35,26 +36,13 @@ Pull request review from profile NOT in the team.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Mergify
-let us see "All pull requests" and also "My pull request" 
+Allow us to see "All pull requests" and also "My pull request" 
+
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/b587513b-12ad-4268-8df3-473360de676f)
 
 And it give us some tools go merge the Pr. 
+
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/6c7c5124-50c9-4cc1-b627-d065e9fd44e6)
 
 Update option, update the branch with the origin branch and create a new Pull Request
