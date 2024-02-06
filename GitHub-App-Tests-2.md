@@ -37,6 +37,10 @@ Also, we tried to do a force push Not having and having permission to do the upd
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/507c406a-6a75-4568-a421-f3906351b96e)
 
+## GitKraken could be a nice tool to download and facilitate the use of Git Hub and the resolution of conflicts. 
+Git Terminal with live Git Visualizations: Commit Graph, Diff, Blame & History. Built-in Merge Conflict Editor. Dark/Light Themes. Integrations. Download Free! Predicts Merge Conflicts. Interactive Rebase. Git Hosting Integrations.
+
+https://www.gitkraken.com/lp/e3?utm_feeditemid=&utm_device=c&utm_term=git%20desktop%20tools&utm_campaign=GK+Git+GUI+-+Search+(EN)&utm_source=google&utm_medium=ppc&hsa_acc=1130375851&hsa_cam=18519961346&hsa_grp=145767943327&hsa_ad=626305507890&hsa_src=g&hsa_tgt=kwd-1714700189439&hsa_kw=git%20desktop%20tools&hsa_mt=b&hsa_net=adwords&hsa_ver=3&gad_source=1&gclid=Cj0KCQiAzoeuBhDqARIsAMdH14H3wFToZPS6y4zSayTbje3RB3HUyQDuKNGPYMfjPh831TmVt02qWtsaAqtXEALw_wcB
 
 
 ## Mergify
@@ -50,7 +54,7 @@ Update option, update the branch with the origin branch and create a new Pull Re
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/dc327f0f-3c6c-4e67-8a87-bb147f2e397e)
 
-Mergify has a "Merge Queues", A merge queue is a mechanism to manage and control the order of merging pull requests into the main branch of your repository. It helps streamline the development process, reduce merge conflicts, and maintain a healthy and stable codebase.
+Mergify has a "Merge Queues" https://docs.mergify.com/merge-queue/  A merge queue is a mechanism to manage and control the order of merging pull requests into the main branch of your repository. It helps streamline the development process, reduce merge conflicts, and maintain a healthy and stable codebase.
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/41e8609d-26da-4335-8734-1684923163ec)
 
