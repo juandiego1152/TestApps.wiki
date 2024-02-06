@@ -44,8 +44,8 @@ Also, we tried to do a force push Not having and having permission to do the upd
 Could be a nice tool to download and facilitate the use of Git Hub and the resolution of conflicts. 
 Git Terminal with live Git Visualizations: Commit Graph, Diff, Blame & History. Built-in Merge Conflict Editor. Dark/Light Themes. Integrations. Download Free! Predicts Merge Conflicts. Interactive Rebase. Git Hosting Integrations.
 
-https://www.gitkraken.com/lp/e3?utm_feeditemid=&utm_device=c&utm_term=git%20desktop%20tools&utm_campaign=GK+Git+GUI+-+Search+(EN)&utm_source=google&utm_medium=ppc&hsa_acc=1130375851&hsa_cam=18519961346&hsa_grp=145767943327&hsa_ad=626305507890&hsa_src=g&hsa_tgt=kwd-1714700189439&hsa_kw=git%20desktop%20tools&hsa_mt=b&hsa_net=adwords&hsa_ver=3&gad_source=1&gclid=Cj0KCQiAzoeuBhDqARIsAMdH14H3wFToZPS6y4zSayTbje3RB3HUyQDuKNGPYMfjPh831TmVt02qWtsaAqtXEALw_wcB
-
+https://www.gitkraken.com/
+https://www.gitkraken.com/git-client/use-cases/resolve-merge-conflicts-like-a-pro
 
 ## Mergify
 Allow us to see all the pull requests" and it gives us some tools to merge the Pr. 
