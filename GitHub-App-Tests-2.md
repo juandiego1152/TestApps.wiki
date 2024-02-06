@@ -54,6 +54,9 @@ Mergify has a "Merge Queues", A merge queue is a mechanism to manage and control
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/41e8609d-26da-4335-8734-1684923163ec)
 
+However, it is not a useful tool since to create the Pull Request for the queue is necessary to run every PR with the specific rules that want to apply in the PR. In this case, we took the initial rules of the documentation after we created the new PR. 
+
+![image](https://github.com/juandiego1152/TestApps/assets/28796562/c2b6cf54-b8f0-4dd4-b81b-05aad3fd358c)
 
 
 ## meercode
