@@ -1,4 +1,5 @@
-Conclusion: create a team 
+Conclusion: Creating a Git Hub team with the privileges to maintain and add this to the Bypass List is the best option for solve conflicts from git hub. 
+
 Resolve conflict within GitHub page. 
 GitHub lets us resolve the conflicts on the same page. 
 
