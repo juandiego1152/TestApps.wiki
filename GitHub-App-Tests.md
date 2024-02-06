@@ -1,3 +1,20 @@
+* https://github.blog/changelog/2022-08-18-bypass-branch-protections-with-a-new-permission/
+* https://docs.github.com/en/enterprise-cloud@latest/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/managing-custom-repository-roles-for-an-organization#repository
+* https://docs.github.com/en/enterprise-cloud@latest/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/about-custom-repository-roles
+* https://docs.github.com/en/enterprise-cloud@latest/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization
+https://docs.github.com/en/enterprise-cloud@latest/organizations/managing-peoples-access-to-your-organization-with-roles/managing-moderators-in-your-organization
+https://docs.github.com/en/enterprise-cloud@latest/organizations/managing-peoples-access-to-your-organization-with-roles/maintaining-ownership-continuity-for-your-organization
+https://docs.github.com/en/enterprise-cloud@latest/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/managing-custom-repository-roles-for-an-organization
+https://www.youtube.com/results?search_query=custom+roles+git+hub
+https://www.youtube.com/watch?v=3zSj_Q02yLU
+https://www.youtube.com/watch?v=Gaffi-KFCUA
+https://www.youtube.com/watch?v=kKbIEPsLj88
+https://docs.gitlab.com/ee/user/project/protected_branches.html
+
+
+
+
+
 
 Resolve conflict within GitHub page. 
 GitHub lets us resolve the conflicts on the same page. 
