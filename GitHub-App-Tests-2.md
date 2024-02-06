@@ -50,7 +50,7 @@ Update option, update the branch with the origin branch and create a new Pull Re
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/dc327f0f-3c6c-4e67-8a87-bb147f2e397e)
 
-Mergify has "Merge Queues", A merge queue is a mechanism to manage and control the order of merging pull requests into the main branch of your repository. It helps streamline the development process, reduce merge conflicts, and maintain a healthy and stable codebase.
+Mergify has a "Merge Queues", A merge queue is a mechanism to manage and control the order of merging pull requests into the main branch of your repository. It helps streamline the development process, reduce merge conflicts, and maintain a healthy and stable codebase.
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/41e8609d-26da-4335-8734-1684923163ec)
 
