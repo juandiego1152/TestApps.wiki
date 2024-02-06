@@ -8,40 +8,31 @@ The problem in our case is we have some protected branches and the merge option 
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/a40c75f4-6b6f-4472-a8bf-3423b0bfe123)
 
-For this test we have created a repo and did some Pull Request to have conflicts there. 
+For this test we have created a organization, a repo and did some Pull Request to have conflicts there. 
 
-![image](https://github.com/juandiego1152/TestApps/assets/28796562/96f03c4e-dfa4-403c-8b82-e756b156f12c)
-
-![image](https://github.com/juandiego1152/TestApps/assets/28796562/b5a815fb-00d2-4e65-9853-a82de9e723bc)
-
-What about the: Branch protection rules ? Some configs apply to the specific branch that we put there. One rule is about Allowing force pushes, this allows specific people to force a push. 
-![image](https://github.com/juandiego1152/TestApps/assets/28796562/ccc79d2f-73d7-4766-a7cb-79e95aaf1ecb)
-
-![image](https://github.com/juandiego1152/TestApps/assets/28796562/aae507db-df21-4c97-aa63-e78f05f103d9)
+![image](https://github.com/juandiego1152/TestApps/assets/28796562/a97c3c29-1a8e-40fb-8dae-b8babcc41718)
 
 
-Also, we have a ruleset, which lets us apply some config rules to a set of branches, maybe with a pattern (release/, main...), with a specific name or even all the branches. The problem with the ruleset in our case covering conflicts is if we "Block force pushes" (picture 2 below) we don't have the option to put specific people there but the option "Branch protection rules" will still working. 
+What about Rulesets ? Some configs apply to a set of branches, maybe with a pattern (release/, main...), with a specific name or even all the branches. One rule is about "Restrict updates" and this don't allow to update the branch if it has conflicts. 
 
-![image](https://github.com/juandiego1152/TestApps/assets/28796562/089801d1-e2a2-41b2-9e6d-db84e64532df)
+![image](https://github.com/juandiego1152/TestApps/assets/28796562/2dcacd54-d7ce-4fa7-ada9-712fa4d78d78)
 
-![image](https://github.com/juandiego1152/TestApps/assets/28796562/01ac68e9-2a5c-4d4a-b18c-3e4f021823fe)
+In the next example, we're going to add one team to Bypass list in this specifi ruleset. We have created this team from "Collaboratos and teams" option, specific with the people allowed to fix this conflicts. We can see that the accounts allowed could resolve conflict while other no. 
 
-In the next example, we're going to allow one account to force pushes, but we're not going to block force pushes from the rulesets. We can see that the account allowed could resolve conflict while another no. 
+![image](https://github.com/juandiego1152/TestApps/assets/28796562/d3add0ba-95a0-4c27-b4ce-9bf3a63df7fe)
 
-Account allowed: 
 
-![image](https://github.com/juandiego1152/TestApps/assets/28796562/b9262231-de4e-479b-9896-c1c7f59cb72e)
 
-Pull request review from profile allowed.
+Pull request review from profile in the team.
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/8575b0c0-ae79-4a02-94bd-3233ccce0ed6)
 
-Pull request review from profile NOT allowed.
+Pull request review from profile NOT in the team.
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/4110caea-227e-4fd7-ae53-bd6ab1e6346b)
 
 
-![image](https://github.com/juandiego1152/TestApps/assets/28796562/76363373-403e-4515-8e63-730a6a2a4072)
+
 
 
 
