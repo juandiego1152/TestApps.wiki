@@ -17,7 +17,7 @@ What about Rulesets ? Some configs apply to a set of branches, maybe with a patt
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/2dcacd54-d7ce-4fa7-ada9-712fa4d78d78)
 
-In the next example, we're going to add one team to Bypass list in this specifi ruleset. We have created this team from "Collaboratos and teams" option, specific with the people allowed to fix this conflicts with "Maintain" role. We can see that the accounts allowed could resolve conflict while other no. 
+In the next example, we will add one team to Bypass list in this specific ruleset. We have created this team from "Collaboratos and teams" option, specifically with the people allowed to fix these conflicts with the "Maintain" role. We can see that the accounts allowed could resolve conflict while another no. 
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/d3add0ba-95a0-4c27-b4ce-9bf3a63df7fe)
 
