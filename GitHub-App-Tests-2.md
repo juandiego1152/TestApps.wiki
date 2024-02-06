@@ -1,4 +1,4 @@
-
+Conclusion: create a team 
 Resolve conflict within GitHub page. 
 GitHub lets us resolve the conflicts on the same page. 
 
