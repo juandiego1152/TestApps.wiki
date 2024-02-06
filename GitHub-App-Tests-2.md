@@ -47,6 +47,8 @@ Git Terminal with live Git Visualizations: Commit Graph, Diff, Blame & History. 
 https://www.gitkraken.com/
 https://www.gitkraken.com/git-client/use-cases/resolve-merge-conflicts-like-a-pro
 
+https://www.youtube.com/watch?v=oA4TmY6HHKY&embeds_referring_euri=https%3A%2F%2Fwww.gitkraken.com%2F&source_ve_path=MjM4NTE&feature=emb_title
+
 ## Mergify
 Allow us to see all the pull requests" and it gives us some tools to merge the Pr. 
 
