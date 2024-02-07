@@ -29,6 +29,9 @@ Pull request review from profile in the team.
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/8575b0c0-ae79-4a02-94bd-3233ccce0ed6)
 
+![image](https://github.com/juandiego1152/TestApps/assets/28796562/8a28298b-2259-420a-882c-3e0fa5516e78)
+
+
 Pull request review from profile NOT in the team.
 
 ![image](https://github.com/juandiego1152/TestApps/assets/28796562/86d04b02-fd00-4ba9-8c26-025507d8d4f2)
